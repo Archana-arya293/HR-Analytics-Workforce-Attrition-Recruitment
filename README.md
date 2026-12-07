@@ -105,7 +105,7 @@ Python was used for data preparation, data cleaning, data quality checks and exp
 
 ### Notebooks
 
-- [Phase 1 – Data Understanding](<Python/HR_Analytics_Phase1_Data_Understanding (1).ipynb>)
+- [Phase 1 – Data Understanding](<Python/HR_Analytics_Phase1_Data_Understanding.ipynb>)
 - [Phase 2 – Exploratory Data Analysis](Python/HR_Analytics_Phase2_EDA.ipynb)
 
 
