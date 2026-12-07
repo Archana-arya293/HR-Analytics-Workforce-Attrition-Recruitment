@@ -98,3 +98,14 @@ GitHub: [Archana-arya293](https://github.com/Archana-arya293)
 
 ### 3. Recruitment Analysis
 ![Recruitment Analysis](Recruitment_Analysis.png)
+
+## Python Analysis
+
+Python was used for data preparation, data cleaning, data quality checks and exploratory data analysis (EDA).
+
+### Notebooks
+
+- [Phase 1 – Data Understanding](<Python/HR_Analytics_Phase1_Data_Understanding (1).ipynb>)
+- [Phase 2 – Exploratory Data Analysis](Python/HR_Analytics_Phase2_EDA.ipynb)
+
+
