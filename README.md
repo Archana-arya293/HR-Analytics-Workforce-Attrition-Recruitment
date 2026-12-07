@@ -87,3 +87,14 @@ This project uses synthetic data for portfolio and learning purposes. The findin
 Aspiring Data Analyst | Python | SQL | Power BI
 
 GitHub: [Archana-arya293](https://github.com/Archana-arya293)
+
+## Power BI Dashboard
+
+### 1. Workforce Overview
+![Workforce Overview](Workforce_Overview.png)
+
+### 2. Attrition Analysis
+![Attrition Analysis](Attrition_Analysis.png)
+
+### 3. Recruitment Analysis
+![Recruitment Analysis](Recruitment_Analysis.png)
