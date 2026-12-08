@@ -103,7 +103,7 @@ The interactive Power BI report contains four analysis pages:
 ![Recruitment Analysis](Recruitment_Analysis.png)
 
 ### 4. Compensation Data Coverage Analysis
-![Compensation Analysis](Compensation_Analysis.png)
+![Compensation Analysis](PowerBI/Compensation_Analysis.png)
 
 **Power BI Report:** [Download HR Analytics Dashboard](PowerBI/Hr_Analytics.pbix)
 
