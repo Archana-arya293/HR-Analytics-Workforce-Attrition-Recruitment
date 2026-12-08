@@ -88,7 +88,10 @@ Aspiring Data Analyst | Python | SQL | Power BI
 
 GitHub: [Archana-arya293](https://github.com/Archana-arya293)
 
+
 ## Power BI Dashboard
+
+The interactive Power BI report contains four analysis pages:
 
 ### 1. Workforce Overview
 ![Workforce Overview](Workforce_Overview.png)
@@ -98,6 +101,12 @@ GitHub: [Archana-arya293](https://github.com/Archana-arya293)
 
 ### 3. Recruitment Analysis
 ![Recruitment Analysis](Recruitment_Analysis.png)
+
+### 4. Compensation Data Coverage Analysis
+![Compensation Analysis](Compensation_Analysis.png)
+
+**Power BI Report:** [Download HR Analytics Dashboard](PowerBI/Hr_Analytics.pbix)
+
 
 ## Python Analysis
 
